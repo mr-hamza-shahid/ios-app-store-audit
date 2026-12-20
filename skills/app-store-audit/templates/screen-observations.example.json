@@ -1,0 +1,202 @@
+{
+  "_how_to": [
+    "One object per screen. unit 'px' with scale 3 for an iPhone screenshot, or 'pt' for a 1x design.",
+    "box is [x, y, width, height] from the top-left. size is text size in the same unit.",
+    "kind: paywall | ad | content | permission_preprompt | other.",
+    "element type: text, button, link, close, toggle, checkbox, countdown, ad, content, image, video, list, control, tab_bar, nav, input.",
+    "text roles: billed_price, breakdown_price, was_price, disclosure, cta, benefit, upsell.",
+    "ad fields: format (banner, native, interstitial, rewarded, app_open), labelled, closable, user_initiated, interrupts, content_rating, mimics_system.",
+    "close fields: for (an ad id, or 'screen'), contrast ('low'), delay_s, opens_ad.",
+    "screen fields you may know from the user: kids_app, age_rating, surface (app, widget, notification, keyboard, app_clip, extension, watch), ad_report_option (true/false), has_free_part, subscription, trial, parental_gate, permission (tracking, notifications, location).",
+    "Leave out what you can't see. Don't guess."
+  ],
+  "screens": [
+    {
+      "name": "Settings paywall (good)",
+      "file": "paywall_good.png",
+      "kind": "paywall",
+      "source": "design",
+      "unit": "pt",
+      "width": 393,
+      "height": 852,
+      "elements": [
+        {
+          "id": "close",
+          "type": "close",
+          "for": "screen",
+          "box": [
+            341,
+            54,
+            44,
+            44
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Go Pro: unlimited projects, no ads, iCloud sync",
+          "role": "benefit",
+          "size": 17,
+          "box": [
+            24,
+            160,
+            345,
+            60
+          ]
+        },
+        {
+          "id": "year",
+          "type": "text",
+          "text": "$49.99 / year",
+          "role": "billed_price",
+          "size": 28,
+          "box": [
+            24,
+            420,
+            345,
+            34
+          ]
+        },
+        {
+          "id": "month-eq",
+          "type": "text",
+          "text": "That's $4.17 a month",
+          "role": "breakdown_price",
+          "size": 15,
+          "box": [
+            24,
+            458,
+            345,
+            20
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Free for 7 days, then $49.99 per year. Renews automatically until cancelled. Cancel anytime in Settings.",
+          "role": "disclosure",
+          "size": 13,
+          "box": [
+            24,
+            640,
+            345,
+            54
+          ]
+        },
+        {
+          "id": "cta",
+          "type": "button",
+          "text": "Start 7-day free trial",
+          "role": "cta",
+          "size": 17,
+          "box": [
+            24,
+            700,
+            345,
+            50
+          ]
+        },
+        {
+          "type": "link",
+          "text": "Restore Purchases",
+          "size": 13,
+          "box": [
+            24,
+            770,
+            110,
+            20
+          ]
+        },
+        {
+          "type": "link",
+          "text": "Terms of Use",
+          "size": 13,
+          "box": [
+            150,
+            770,
+            90,
+            20
+          ]
+        },
+        {
+          "type": "link",
+          "text": "Privacy Policy",
+          "size": 13,
+          "box": [
+            260,
+            770,
+            100,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level-complete interstitial (bad)",
+      "file": "interstitial.png",
+      "kind": "ad",
+      "unit": "pt",
+      "width": 393,
+      "height": 852,
+      "ad_report_option": false,
+      "elements": [
+        {
+          "id": "inter",
+          "type": "ad",
+          "format": "interstitial",
+          "labelled": false,
+          "interrupts": "purchase",
+          "box": [
+            0,
+            0,
+            393,
+            852
+          ]
+        },
+        {
+          "id": "x",
+          "type": "close",
+          "for": "inter",
+          "contrast": "low",
+          "delay_s": 15,
+          "box": [
+            360,
+            60,
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tracking pre-prompt (bad)",
+      "file": "att_preprompt.png",
+      "kind": "permission_preprompt",
+      "permission": "tracking",
+      "unit": "pt",
+      "width": 393,
+      "height": 852,
+      "elements": [
+        {
+          "type": "text",
+          "text": "Allow tracking and get 100 free coins!",
+          "size": 22,
+          "box": [
+            24,
+            300,
+            345,
+            60
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Allow",
+          "box": [
+            24,
+            700,
+            345,
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

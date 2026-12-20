@@ -1,0 +1,10 @@
+{
+  "name": "app-store-audit",
+  "version": "1.0.0",
+  "description": "Audits iOS, Flutter, React Native and other mobile projects for App Store review rejections, with fixes and deadlines, plus screenshot reviews of paywalls, ads and permission prompts.",
+  "author": { "name": "Muhammad Hamza Shahid", "url": "https://github.com/mr-hamza-shahid" },
+  "homepage": "https://github.com/mr-hamza-shahid/ios-app-store-audit",
+  "repository": "https://github.com/mr-hamza-shahid/ios-app-store-audit",
+  "license": "MIT",
+  "keywords": ["ios","app-store","app-review","flutter","audit","claude-code"]
+}

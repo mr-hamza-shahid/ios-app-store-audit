@@ -1,0 +1,228 @@
+{
+  "last_verified": "2026-12-17",
+  "required_reason_apis": {
+    "source": "https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api",
+    "categories": {
+      "NSPrivacyAccessedAPICategoryFileTimestamp": {
+        "label": "File timestamp APIs",
+        "reasons": [
+          "DDA9.1",
+          "C617.1",
+          "3B52.1",
+          "0A2A.1"
+        ],
+        "source_patterns": [
+          "\\bfileModificationDate\\b",
+          "\\bfileCreationDate\\b",
+          "NSFileCreationDate",
+          "NSFileModificationDate",
+          "NSURLContentModificationDateKey",
+          "NSURLCreationDateKey",
+          "contentModificationDateKey",
+          "\\bgetattrlist(bulk|at)?\\s*\\(",
+          "\\bfgetattrlist\\s*\\(",
+          "\\b(f|l)?stat(at)?\\s*\\(",
+          "attributesOfItem\\s*\\(",
+          "\\.contentModificationDate\\b",
+          "\\.creationDateKey\\b",
+          "\\.contentModificationDateKey\\b",
+          "\\[NSFileManager[^\\]]*attributesOfItemAtPath"
+        ],
+        "binary_symbols": [
+          "NSFileCreationDate",
+          "NSFileModificationDate",
+          "NSURLContentModificationDateKey",
+          "NSURLCreationDateKey",
+          "_getattrlist",
+          "_getattrlistbulk",
+          "_fgetattrlist",
+          "_getattrlistat",
+          "_stat",
+          "_fstat",
+          "_fstatat",
+          "_lstat"
+        ]
+      },
+      "NSPrivacyAccessedAPICategorySystemBootTime": {
+        "label": "System boot time APIs",
+        "reasons": [
+          "35F9.1",
+          "8FFB.1",
+          "3D61.1"
+        ],
+        "source_patterns": [
+          "\\bsystemUptime\\b",
+          "\\bmach_absolute_time\\s*\\("
+        ],
+        "binary_symbols": [
+          "systemUptime",
+          "_mach_absolute_time"
+        ]
+      },
+      "NSPrivacyAccessedAPICategoryDiskSpace": {
+        "label": "Disk space APIs",
+        "reasons": [
+          "85F4.1",
+          "E174.1",
+          "7D9E.1",
+          "B728.1"
+        ],
+        "source_patterns": [
+          "volumeAvailableCapacity",
+          "volumeTotalCapacity",
+          "NSURLVolumeAvailableCapacity",
+          "NSURLVolumeTotalCapacityKey",
+          "NSFileSystemFreeSize",
+          "NSFileSystemSize",
+          "\\.systemFreeSize\\b",
+          "\\.systemSize\\b",
+          "\\b(f)?statv?fs\\s*\\("
+        ],
+        "binary_symbols": [
+          "NSURLVolumeAvailableCapacityKey",
+          "NSURLVolumeAvailableCapacityForImportantUsageKey",
+          "NSURLVolumeAvailableCapacityForOpportunisticUsageKey",
+          "NSURLVolumeTotalCapacityKey",
+          "NSFileSystemFreeSize",
+          "NSFileSystemSize",
+          "_statfs",
+          "_statvfs",
+          "_fstatfs",
+          "_fstatvfs"
+        ]
+      },
+      "NSPrivacyAccessedAPICategoryActiveKeyboards": {
+        "label": "Active keyboard APIs",
+        "reasons": [
+          "3EC4.1",
+          "54BD.1"
+        ],
+        "source_patterns": [
+          "\\bactiveInputModes\\b"
+        ],
+        "binary_symbols": [
+          "activeInputModes"
+        ]
+      },
+      "NSPrivacyAccessedAPICategoryUserDefaults": {
+        "label": "User defaults APIs",
+        "reasons": [
+          "CA92.1",
+          "1C8F.1",
+          "C56D.1",
+          "AC6B.1"
+        ],
+        "source_patterns": [
+          "\\bUserDefaults\\b",
+          "\\bNSUserDefaults\\b",
+          "@AppStorage\\b"
+        ],
+        "binary_symbols": [
+          "NSUserDefaults"
+        ]
+      }
+    }
+  },
+  "privacy_sdks": {
+    "source": "https://developer.apple.com/support/third-party-SDK-requirements/",
+    "note": "Apple's list of commonly used third-party SDKs. Each must include its own privacy manifest, and a signature when shipped as a binary. Use a release that includes them (most added them in the first half of 2024).",
+    "names": [
+      "Abseil",
+      "AFNetworking",
+      "Alamofire",
+      "AppAuth",
+      "BoringSSL",
+      "openssl_grpc",
+      "Capacitor",
+      "Charts",
+      "connectivity_plus",
+      "Cordova",
+      "device_info_plus",
+      "DKImagePickerController",
+      "DKPhotoGallery",
+      "FBAEMKit",
+      "FBLPromises",
+      "FBSDKCoreKit",
+      "FBSDKCoreKit_Basics",
+      "FBSDKLoginKit",
+      "FBSDKShareKit",
+      "file_picker",
+      "FirebaseABTesting",
+      "FirebaseAuth",
+      "FirebaseCore",
+      "FirebaseCoreDiagnostics",
+      "FirebaseCoreExtension",
+      "FirebaseCoreInternal",
+      "FirebaseCrashlytics",
+      "FirebaseDynamicLinks",
+      "FirebaseFirestore",
+      "FirebaseInstallations",
+      "FirebaseMessaging",
+      "FirebaseRemoteConfig",
+      "Flutter",
+      "flutter_inappwebview",
+      "flutter_local_notifications",
+      "fluttertoast",
+      "FMDB",
+      "geolocator_apple",
+      "GoogleDataTransport",
+      "GoogleSignIn",
+      "GoogleToolboxForMac",
+      "GoogleUtilities",
+      "grpcpp",
+      "GTMAppAuth",
+      "GTMSessionFetcher",
+      "hermes",
+      "image_picker_ios",
+      "IQKeyboardManager",
+      "IQKeyboardManagerSwift",
+      "Kingfisher",
+      "leveldb",
+      "Lottie",
+      "MBProgressHUD",
+      "nanopb",
+      "OneSignal",
+      "OneSignalCore",
+      "OneSignalExtension",
+      "OneSignalOutcomes",
+      "OpenSSL",
+      "OrderedSet",
+      "package_info",
+      "package_info_plus",
+      "path_provider",
+      "path_provider_ios",
+      "Promises",
+      "Protobuf",
+      "Reachability",
+      "RealmSwift",
+      "RxCocoa",
+      "RxRelay",
+      "RxSwift",
+      "SDWebImage",
+      "share_plus",
+      "shared_preferences_ios",
+      "SnapKit",
+      "sqflite",
+      "Starscream",
+      "SVProgressHUD",
+      "SwiftyGif",
+      "SwiftyJSON",
+      "Toast",
+      "UnityFramework",
+      "url_launcher",
+      "url_launcher_ios",
+      "video_player_avfoundation",
+      "wakelock",
+      "webview_flutter_wkwebview"
+    ]
+  },
+  "metadata_limits": {
+    "source": "https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information",
+    "name": 30,
+    "subtitle": 30,
+    "keywords": 100,
+    "promotional_text": 170,
+    "description": 4000,
+    "release_notes": 4000
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Onboarding paywall (bad)",
+  "file": "paywall_v3.png",
+  "kind": "paywall",
+  "source": "screenshot",
+  "unit": "px", "scale": 3, "width": 1179, "height": 2556,
+  "has_free_part": true,
+  "elements": [
+    {"id": "headline", "type": "text", "text": "Unlock Pro", "size": 96, "box": [90, 300, 1000, 120]},
+    {"id": "week", "type": "text", "text": "Just $0.96 / week", "role": "breakdown_price", "size": 108, "box": [90, 700, 1000, 130]},
+    {"id": "year", "type": "text", "text": "$49.99 billed yearly", "role": "billed_price", "size": 33, "contrast": "low", "box": [90, 860, 600, 40]},
+    {"id": "trial-toggle", "type": "toggle", "text": "Enable free trial", "on": true, "box": [90, 1000, 1000, 130]},
+    {"id": "timer", "type": "countdown", "text": "Offer ends in 09:59", "size": 42, "box": [90, 1200, 700, 50]},
+    {"id": "cta", "type": "button", "text": "Continue", "role": "cta", "size": 54, "box": [90, 2200, 1000, 160]},
+    {"id": "close", "type": "close", "for": "screen", "contrast": "low", "delay_s": 5, "box": [1080, 150, 54, 54]}
+  ]
+}

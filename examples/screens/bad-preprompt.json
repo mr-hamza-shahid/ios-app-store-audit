@@ -1,0 +1,11 @@
+{
+  "name": "Tracking pre-prompt (bad)",
+  "file": "att_preprompt.png",
+  "kind": "permission_preprompt",
+  "permission": "tracking",
+  "unit": "pt", "width": 393, "height": 852,
+  "elements": [
+    {"type": "text", "text": "Allow tracking and get 100 free coins!", "size": 22, "box": [24, 300, 345, 60]},
+    {"type": "button", "text": "Allow", "box": [24, 700, 345, 50]}
+  ]
+}

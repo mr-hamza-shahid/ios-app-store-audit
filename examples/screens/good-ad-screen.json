@@ -1,0 +1,14 @@
+{
+  "name": "Feed with native ad (good)",
+  "file": "feed.png",
+  "kind": "content",
+  "unit": "pt", "width": 393, "height": 852,
+  "ad_report_option": true,
+  "elements": [
+    {"id": "post1", "type": "content", "box": [16, 110, 361, 220]},
+    {"id": "native", "type": "ad", "format": "native", "box": [16, 350, 361, 180]},
+    {"id": "label", "type": "text", "text": "Sponsored", "size": 12, "box": [24, 356, 70, 16]},
+    {"id": "post2", "type": "content", "box": [16, 550, 361, 200]},
+    {"id": "tabbar", "type": "tab_bar", "box": [0, 770, 393, 82]}
+  ]
+}

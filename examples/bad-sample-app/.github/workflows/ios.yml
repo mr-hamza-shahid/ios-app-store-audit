@@ -1,0 +1,10 @@
+name: iOS build
+on: [push]
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: '15.4' }
+      - run: xcodebuild -project BadSample.xcodeproj -scheme BadSample build

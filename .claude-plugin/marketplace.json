@@ -1,0 +1,11 @@
+{
+  "name": "app-store-audit",
+  "owner": { "name": "Muhammad Hamza Shahid", "url": "https://github.com/mr-hamza-shahid" },
+  "plugins": [
+    {
+      "name": "app-store-audit",
+      "source": "./",
+      "description": "Audits iOS, Flutter, React Native and other mobile projects for App Store review rejections, with fixes and deadlines, plus screenshot reviews of paywalls, ads and permission prompts."
+    }
+  ]
+}

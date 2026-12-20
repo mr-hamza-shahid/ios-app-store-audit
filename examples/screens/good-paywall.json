@@ -1,0 +1,18 @@
+{
+  "name": "Settings paywall (good)",
+  "file": "paywall_good.png",
+  "kind": "paywall",
+  "source": "design",
+  "unit": "pt", "width": 393, "height": 852,
+  "elements": [
+    {"id": "close", "type": "close", "for": "screen", "box": [341, 54, 44, 44]},
+    {"type": "text", "text": "Go Pro: unlimited projects, no ads, iCloud sync", "role": "benefit", "size": 17, "box": [24, 160, 345, 60]},
+    {"id": "year", "type": "text", "text": "$49.99 / year", "role": "billed_price", "size": 28, "box": [24, 420, 345, 34]},
+    {"id": "month-eq", "type": "text", "text": "That's $4.17 a month", "role": "breakdown_price", "size": 15, "box": [24, 458, 345, 20]},
+    {"type": "text", "text": "Free for 7 days, then $49.99 per year. Renews automatically until cancelled. Cancel anytime in Settings.", "role": "disclosure", "size": 13, "box": [24, 640, 345, 54]},
+    {"id": "cta", "type": "button", "text": "Start 7-day free trial", "role": "cta", "size": 17, "box": [24, 700, 345, 50]},
+    {"type": "link", "text": "Restore Purchases", "size": 13, "box": [24, 770, 110, 20]},
+    {"type": "link", "text": "Terms of Use", "size": 13, "box": [150, 770, 90, 20]},
+    {"type": "link", "text": "Privacy Policy", "size": 13, "box": [260, 770, 100, 20]}
+  ]
+}

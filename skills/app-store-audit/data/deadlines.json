@@ -1,0 +1,116 @@
+{
+  "last_verified": "2026-12-17",
+  "note": "Dates from Apple's own pages. status: in_effect (already enforced), announced (Apple has published it), expected (pattern, not announced). precision 'month' means Apple named only the month; the first day is used so nothing is planned too late.",
+  "sources": {
+    "upcoming_requirements": "https://developer.apple.com/news/upcoming-requirements/",
+    "submissions": "https://developer.apple.com/app-store/submissions/",
+    "guidelines": "https://developer.apple.com/app-store/review/guidelines/",
+    "news": "https://developer.apple.com/news/"
+  },
+  "deadlines": {
+    "sdk_26": {
+      "title": "Apps must be built with Xcode 26 and the iOS/iPadOS 26 SDK or later",
+      "date": "2026-04-28", "status": "in_effect", "min_xcode": 26, "min_sdk": 26,
+      "source": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "min_target_13": {
+      "title": "iOS and iPadOS apps must target iOS 13 or later",
+      "date": "2026-09-09", "status": "in_effect", "min_ios": 13,
+      "source": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "sdk_27": {
+      "title": "Apps must be built with Xcode 27 and the iOS & iPadOS 27 SDK or later",
+      "date": "2027-04-01", "precision": "month", "status": "announced", "min_xcode": 27, "min_sdk": 27,
+      "source": "https://developer.apple.com/app-store/submissions/"
+    },
+    "min_target_15": {
+      "title": "iOS and iPadOS apps must target iOS 15 or later",
+      "date": "2027-04-01", "precision": "month", "status": "announced", "min_ios": 15,
+      "source": "https://developer.apple.com/app-store/submissions/"
+    },
+    "uiscene_required": {
+      "title": "UIKit apps built with the iOS 27 SDK must adopt the UIScene life cycle or they won't launch",
+      "date": "2027-04-01", "precision": "month", "status": "announced",
+      "why_date": "Apple TN3187: required when building with the SDK of the next major release after iOS 26; that SDK becomes mandatory for uploads in April 2027.",
+      "source": "https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle"
+    },
+    "launch_screen_27": {
+      "title": "Apps built with the iOS 27 SDK must provide a launch screen (ITMS-90870)",
+      "date": "2027-04-01", "precision": "month", "status": "announced",
+      "source": "https://developer.apple.com/app-store/submissions/"
+    },
+    "design_compat_removed": {
+      "title": "UIDesignRequiresCompatibility (Liquid Glass opt-out) has no effect when built with the iOS 27 SDK",
+      "date": "2027-04-01", "precision": "month", "status": "announced",
+      "source": "https://developer.apple.com/documentation/bundleresources/information-property-list/uidesignrequirescompatibility"
+    },
+    "privacy_manifests": {
+      "title": "Privacy manifest with approved reasons for required-reason APIs; listed third-party SDKs need their own manifest and signature",
+      "date": "2024-05-01", "status": "in_effect",
+      "source": "https://developer.apple.com/support/third-party-SDK-requirements/"
+    },
+    "account_deletion": {
+      "title": "Apps that allow account creation must let users start account deletion in the app",
+      "date": "2022-06-30", "status": "in_effect",
+      "source": "https://developer.apple.com/support/offering-account-deletion-in-your-app/"
+    },
+    "att": {
+      "title": "AppTrackingTransparency permission required to track or read the advertising identifier",
+      "date": "2021-04-26", "status": "in_effect",
+      "source": "https://developer.apple.com/app-store/user-privacy-and-data-use/"
+    },
+    "age_rating_answers": {
+      "title": "Answer the updated age rating questions (13+, 16+, 18+ tiers) in App Store Connect",
+      "date": "2026-01-31", "status": "in_effect",
+      "source": "https://developer.apple.com/news/upcoming-requirements/"
+    },
+    "social_media_capability": {
+      "title": "Indicate social media capabilities in App Store Connect age rating",
+      "date": "2026-09-09", "status": "in_effect",
+      "source": "https://developer.apple.com/news/?id=k1mtkt1k"
+    },
+    "age_assurance_texas": {
+      "title": "Texas SB 2420: age assurance and parental consent for minors' downloads, purchases and significant updates",
+      "date": "2026-06-04", "status": "in_effect",
+      "source": "https://developer.apple.com/news/?id=sg176nne"
+    },
+    "age_assurance_utah": {
+      "title": "Utah App Store Accountability Act: age categories shared through the Declared Age Range API",
+      "date": "2026-05-06", "status": "in_effect",
+      "source": "https://developer.apple.com/news/?id=f5zj08ey"
+    },
+    "age_assurance_louisiana": {
+      "title": "Louisiana age assurance law: age categories shared through the Declared Age Range API",
+      "date": "2026-07-01", "status": "in_effect",
+      "source": "https://developer.apple.com/news/?id=f5zj08ey"
+    },
+    "dsa_trader": {
+      "title": "EU Digital Services Act trader status, or the app is removed from the EU App Store",
+      "date": "2025-02-17", "status": "in_effect",
+      "source": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements"
+    },
+    "guidelines_2026_10": {
+      "title": "App Review Guidelines revision: 2.3.14 creative assets, 2.5.19 hidden or dormant features, 1.2 safeguards tied to the Code of Conduct",
+      "date": "2026-10-16", "status": "in_effect",
+      "source": "https://developer.apple.com/news/?id=92th7e5i"
+    },
+    "iphone_duo": {
+      "title": "iPhone Duo: apps built with the iOS 27.1 SDK are laid out edge to edge on the inner display (recommendations, no deadline)",
+      "date": null, "status": "announced",
+      "source": "https://developer.apple.com/iphone-duo/prepare/"
+    }
+  },
+  "console_gates": {
+    "title": "App Store Connect items the code can't show",
+    "items": [
+      {"id": "age_rating", "title": "Age rating questionnaire answered with the new 13+, 16+ and 18+ questions, including social media capabilities", "source": "https://developer.apple.com/news/upcoming-requirements/"},
+      {"id": "privacy_label", "title": "App Privacy answers match what the app and every SDK collect, and whether data is linked or used for tracking", "source": "https://developer.apple.com/app-store/app-privacy-details/"},
+      {"id": "privacy_url", "title": "Privacy policy URL set in App Store Connect and reachable from inside the app", "source": "https://developer.apple.com/app-store/review/guidelines/#5.1.1"},
+      {"id": "dsa", "title": "EU trader status provided and verified (if you distribute in the EU)", "source": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements"},
+      {"id": "export", "title": "Export compliance answered (or ITSAppUsesNonExemptEncryption set in Info.plist)", "source": "https://developer.apple.com/documentation/security/complying-with-encryption-export-regulations"},
+      {"id": "review_notes", "title": "App Review notes: demo account that works, backend live, non-obvious features and new features described specifically (2.1, 2.3.1(a))", "source": "https://developer.apple.com/app-store/review/guidelines/#2.1"},
+      {"id": "iap_ready", "title": "In-app purchases and subscriptions created, 'Ready to Submit', attached to this version, Paid Apps agreement active", "source": "https://developer.apple.com/app-store/review/guidelines/#2.1"},
+      {"id": "accessibility", "title": "Accessibility Nutrition Labels filled in (optional, shown on the product page)", "source": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/"}
+    ]
+  }
+}

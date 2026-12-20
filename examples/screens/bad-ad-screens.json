@@ -1,0 +1,27 @@
+{
+  "screens": [
+    {
+      "name": "Article with sticky banner (bad)",
+      "file": "article_banner.png",
+      "kind": "content",
+      "unit": "pt", "width": 393, "height": 852,
+      "age_rating": "4+",
+      "elements": [
+        {"id": "article", "type": "content", "box": [0, 100, 393, 640]},
+        {"id": "banner", "type": "ad", "format": "banner", "labelled": false, "box": [0, 690, 393, 110]},
+        {"id": "tabbar", "type": "tab_bar", "box": [0, 770, 393, 82]}
+      ]
+    },
+    {
+      "name": "Level-complete interstitial (bad)",
+      "file": "interstitial.png",
+      "kind": "ad",
+      "unit": "pt", "width": 393, "height": 852,
+      "ad_report_option": false,
+      "elements": [
+        {"id": "inter", "type": "ad", "format": "interstitial", "labelled": false, "interrupts": "purchase", "box": [0, 0, 393, 852]},
+        {"id": "x", "type": "close", "for": "inter", "contrast": "low", "delay_s": 15, "box": [360, 60, 18, 18]}
+      ]
+    }
+  ]
+}

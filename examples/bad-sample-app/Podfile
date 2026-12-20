@@ -1,0 +1,9 @@
+platform :ios, '11.0'
+target 'BadSample' do
+  use_frameworks!
+  pod 'Google-Mobile-Ads-SDK'
+  pod 'GoogleSignIn'
+  pod 'Firebase/Auth'
+  pod 'AFNetworking', '~> 3.0'
+  pod 'Stripe'
+end
